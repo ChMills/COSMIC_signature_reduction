@@ -1,0 +1,53 @@
+THIS FILE CONTAINS THE METADATA ABOUT SYSTEM AND RUNTIME
+
+
+-------System Info-------
+Operating System Name: Linux
+Nodename: maths-pgr-073
+Release: 5.4.0-150-generic
+Version: #167~18.04.1-Ubuntu SMP Wed May 24 00:51:42 UTC 2023
+
+-------Python and Package Versions------- 
+Python Version: 3.11.15
+SigProfilerPlotting Version: 1.6.0
+SigProfilerMatrixGenerator Version: 1.6.0
+SigProfilerAssignment Version: 1.1.4
+Pandas version: 2.3.3
+Numpy version: 2.2.6
+
+--------------EXECUTION PARAMETERS--------------
+INPUT DATA
+	input_type: matrix
+	output: results
+	samples: results/decomposition_input_samples.tsv
+	cpu: -1
+	reference_genome: GRCh38
+	context_types: 96
+	exome: False
+COSMIC MATCH
+	cosmic_version: 3.5
+	nnls_add_penalty: 0.05
+	nnls_remove_penalty: 0.01
+	initial_remove_penalty: 0.05
+	de_novo_fit_penalty: 0.02
+	export_probabilities: False
+	collapse_to_SBS96: False
+	denovo_refit_option: False
+	decompose_fit_option: True
+	cosmic_fit_option: False
+
+-------Analysis Progress------- 
+[2026-12-04 14:29:45] Analysis started: 
+
+ Decomposing De Novo Signatures  .....
+ [2026-12-04 14:29:45] Assigning decomposed signature 
+
+ Finished Decompose fitting! 
+Execution time:0:00:11.773650
+
+[2026-12-04 14:29:57] Analysis ended: 
+
+-------Job Status------- 
+Assignment of mutational signatures completed successfully! 
+Total execution time: 0:00:11 
+Results can be found in:  results  folder

@@ -1,0 +1,2692 @@
+************************ Stepwise Description of Signature Assignment to Samples ************************
+
+
+
+
+                    ################ Sample 1 #################
+############################# Initial Composition ####################################
+   eSS5
+0   1.0
+L2 Error %: 0.62
+Cosine Similarity: 0.79
+############################## Composition After Initial Remove ###############################
+   eSS5
+0   1.0
+L2 Error %: 0.62
+Cosine Similarity: 0.79
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 3 #################
+############################# Initial Composition ####################################
+   eSS39
+0    1.0
+L2 Error %: 0.43
+Cosine Similarity: 0.72
+############################## Composition After Initial Remove ###############################
+   eSS39
+0    1.0
+L2 Error %: 0.69
+Cosine Similarity: 0.72
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS5']
+L2 Error % 0.62
+Cosine Similarity 0.79
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS5']
+L2 Error % 0.62
+Cosine Similarity 0.79
+
+#################### Final Composition #################################
+['eSS5']
+L2 Error % 0.62
+Cosine Similarity 0.79
+####################################### Composition After Add-Remove #######################################
+   eSS5
+0   1.0
+L2 Error %: 0.62
+Cosine Similarity: 0.79
+
+
+
+
+
+                    ################ Sample 5 #################
+############################# Initial Composition ####################################
+   eSS6
+0   1.0
+L2 Error %: 0.22
+Cosine Similarity: 0.89
+############################## Composition After Initial Remove ###############################
+   eSS6
+0   1.0
+L2 Error %: 0.46
+Cosine Similarity: 0.89
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 8 #################
+############################# Initial Composition ####################################
+   eSS27
+0    1.0
+L2 Error %: 0.34
+Cosine Similarity: 0.9
+############################## Composition After Initial Remove ###############################
+   eSS27
+0    1.0
+L2 Error %: 0.44
+Cosine Similarity: 0.9
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS39']
+L2 Error % 0.54
+Cosine Similarity 0.72
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS39']
+L2 Error % 0.54
+Cosine Similarity 0.72
+
+#################### Final Composition #################################
+['eSS39']
+L2 Error % 0.54
+Cosine Similarity 0.72
+####################################### Composition After Add-Remove #######################################
+   eSS39
+0    1.0
+L2 Error %: 0.54
+Cosine Similarity: 0.72
+
+
+
+
+
+                    ################ Sample 9 #################
+############################# Initial Composition ####################################
+   eSS47
+0    1.0
+L2 Error %: 0.73
+Cosine Similarity: 0.66
+############################## Composition After Initial Remove ###############################
+   eSS47
+0    1.0
+L2 Error %: 0.75
+Cosine Similarity: 0.66
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS6']
+L2 Error % 0.38
+Cosine Similarity 0.89
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS6']
+L2 Error % 0.38
+Cosine Similarity 0.89
+
+#################### Final Composition #################################
+['eSS6']
+L2 Error % 0.38
+Cosine Similarity 0.89
+####################################### Composition After Add-Remove #######################################
+   eSS6
+0   1.0
+L2 Error %: 0.38
+Cosine Similarity: 0.89
+
+
+
+
+
+                    ################ Sample 10 #################
+############################# Initial Composition ####################################
+   eSS40
+0    1.0
+L2 Error %: 0.88
+Cosine Similarity: 0.42
+############################## Composition After Initial Remove ###############################
+   eSS40
+0    1.0
+L2 Error %: 0.91
+Cosine Similarity: 0.42
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS27']
+L2 Error % 0.38
+Cosine Similarity 0.9
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS27']
+L2 Error % 0.38
+Cosine Similarity 0.9
+
+#################### Final Composition #################################
+['eSS27']
+L2 Error % 0.38
+Cosine Similarity 0.9
+
+
+
+
+
+                    ################ Sample 6 #################
+############################# Initial Composition ####################################
+   eSS5
+0   1.0
+L2 Error %: 0.66
+Cosine Similarity: 0.73
+############################## Composition After Initial Remove ###############################
+   eSS5
+0   1.0
+L2 Error %: 0.68
+Cosine Similarity: 0.73
+
+############################## Performing Add-Remove Step ##############################
+####################################### Composition After Add-Remove #######################################
+   eSS27
+0    1.0
+L2 Error %: 0.38
+Cosine Similarity: 0.9
+
+
+
+
+
+                    ################ Sample 11 #################
+############################# Initial Composition ####################################
+   eSS47
+0    1.0
+L2 Error %: 0.37
+Cosine Similarity: 0.56
+############################## Composition After Initial Remove ###############################
+   eSS47
+0    1.0
+L2 Error %: 0.83
+Cosine Similarity: 0.56
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS47']
+L2 Error % 0.75
+Cosine Similarity 0.66
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS47']
+L2 Error % 0.75
+Cosine Similarity 0.66
+
+#################### Final Composition #################################
+['eSS47']
+L2 Error % 0.75
+Cosine Similarity 0.66
+####################################### Composition After Add-Remove #######################################
+   eSS47
+0    1.0
+L2 Error %: 0.75
+Cosine Similarity: 0.66
+
+
+
+
+
+                    ################ Sample 12 #################
+############################# Initial Composition ####################################
+   eSS39
+0    1.0
+L2 Error %: 0.67
+Cosine Similarity: 0.62
+############################## Composition After Initial Remove ###############################
+   eSS39
+0    1.0
+L2 Error %: 0.78
+Cosine Similarity: 0.62
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 2 #################
+############################# Initial Composition ####################################
+   eSS26
+0    1.0
+L2 Error %: 0.74
+Cosine Similarity: 0.66
+############################## Composition After Initial Remove ###############################
+   eSS26
+0    1.0
+L2 Error %: 0.75
+Cosine Similarity: 0.66
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS40']
+L2 Error % 0.91
+Cosine Similarity 0.42
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS40']
+L2 Error % 0.91
+Cosine Similarity 0.42
+
+#################### Final Composition #################################
+['eSS40']
+L2 Error % 0.91
+Cosine Similarity 0.42
+####################################### Composition After Add-Remove #######################################
+   eSS40
+0    1.0
+L2 Error %: 0.91
+Cosine Similarity: 0.42
+
+
+
+
+
+                    ################ Sample 13 #################
+############################# Initial Composition ####################################
+   eSS9
+0   1.0
+L2 Error %: 0.71
+Cosine Similarity: 0.67
+############################## Composition After Initial Remove ###############################
+   eSS9
+0   1.0
+L2 Error %: 0.74
+Cosine Similarity: 0.67
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 14 #################
+############################# Initial Composition ####################################
+   eSS29
+0    1.0
+L2 Error %: 0.9
+Cosine Similarity: 0.4
+############################## Composition After Initial Remove ###############################
+   eSS29
+0    1.0
+L2 Error %: 0.92
+Cosine Similarity: 0.4
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS5']
+L2 Error % 0.68
+Cosine Similarity 0.73
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS5']
+L2 Error % 0.68
+Cosine Similarity 0.73
+
+#################### Final Composition #################################
+['eSS5']
+L2 Error % 0.68
+Cosine Similarity 0.73
+####################################### Composition After Add-Remove #######################################
+   eSS5
+0   1.0
+L2 Error %: 0.68
+Cosine Similarity: 0.73
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS39']
+L2 Error % 0.69
+Cosine Similarity 0.62
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS39']
+L2 Error % 0.69
+Cosine Similarity 0.62
+
+#################### Final Composition #################################
+['eSS39']
+L2 Error % 0.69
+Cosine Similarity 0.62
+####################################### Composition After Add-Remove #######################################
+   eSS39
+0    1.0
+L2 Error %: 0.69
+Cosine Similarity: 0.62
+
+
+
+
+
+                    ################ Sample 15 #################
+############################# Initial Composition ####################################
+   eSS9
+0   1.0
+L2 Error %: 0.55
+Cosine Similarity: 0.82
+############################## Composition After Initial Remove ###############################
+   eSS9
+0   1.0
+L2 Error %: 0.57
+Cosine Similarity: 0.82
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS26']
+L2 Error % 0.75
+Cosine Similarity 0.66
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS26']
+L2 Error % 0.75
+Cosine Similarity 0.66
+
+#################### Final Composition #################################
+['eSS26']
+L2 Error % 0.75
+Cosine Similarity 0.66
+####################################### Composition After Add-Remove #######################################
+   eSS26
+0    1.0
+L2 Error %: 0.75
+Cosine Similarity: 0.66
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS9']
+L2 Error % 0.74
+Cosine Similarity 0.67
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS9']
+L2 Error % 0.74
+Cosine Similarity 0.67
+
+#################### Final Composition #################################
+['eSS9']
+L2 Error % 0.74
+Cosine Similarity 0.67
+####################################### Composition After Add-Remove #######################################
+   eSS9
+0   1.0
+L2 Error %: 0.74
+Cosine Similarity: 0.67
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS16']
+L2 Error % 0.54
+Cosine Similarity 0.81
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS16']
+L2 Error % 0.51
+Cosine Similarity 0.81
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 2 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS16']
+L2 Error % 0.51
+Cosine Similarity 0.81
+
+#################### Final Composition #################################
+['eSS16']
+L2 Error % 0.51
+Cosine Similarity 0.81
+####################################### Composition After Add-Remove #######################################
+   eSS16
+0    1.0
+L2 Error %: 0.51
+Cosine Similarity: 0.81
+
+
+
+
+
+                    ################ Sample 16 #################
+############################# Initial Composition ####################################
+   eSS28
+0    1.0
+L2 Error %: 0.13
+Cosine Similarity: 0.99
+############################## Composition After Initial Remove ###############################
+   eSS28
+0    1.0
+L2 Error %: 0.13
+Cosine Similarity: 0.99
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 17 #################
+############################# Initial Composition ####################################
+   eSS43
+0    1.0
+L2 Error %: 0.41
+Cosine Similarity: 0.81
+############################## Composition After Initial Remove ###############################
+   eSS43
+0    1.0
+L2 Error %: 0.58
+Cosine Similarity: 0.81
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 7 #################
+############################# Initial Composition ####################################
+   eSS27
+0    1.0
+L2 Error %: 0.41
+Cosine Similarity: 0.91
+############################## Composition After Initial Remove ###############################
+   eSS27
+0    1.0
+L2 Error %: 0.41
+Cosine Similarity: 0.91
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 18 #################
+############################# Initial Composition ####################################
+   eSS2
+0   1.0
+L2 Error %: 0.97
+Cosine Similarity: 0.23
+############################## Composition After Initial Remove ###############################
+   eSS2
+0   1.0
+L2 Error %: 0.97
+Cosine Similarity: 0.23
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS29']
+L2 Error % 0.92
+Cosine Similarity 0.4
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS29']
+L2 Error % 0.92
+Cosine Similarity 0.4
+
+#################### Final Composition #################################
+['eSS29']
+L2 Error % 0.92
+Cosine Similarity 0.4
+####################################### Composition After Add-Remove #######################################
+   eSS29
+0    1.0
+L2 Error %: 0.92
+Cosine Similarity: 0.4
+
+
+
+
+
+                    ################ Sample 4 #################
+############################# Initial Composition ####################################
+   eSS17
+0    1.0
+L2 Error %: 0.11
+Cosine Similarity: 0.95
+############################## Composition After Initial Remove ###############################
+   eSS17
+0    1.0
+L2 Error %: 0.31
+Cosine Similarity: 0.95
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 19 #################
+############################# Initial Composition ####################################
+   eSS19
+0    1.0
+L2 Error %: 0.68
+Cosine Similarity: 0.69
+############################## Composition After Initial Remove ###############################
+   eSS19
+0    1.0
+L2 Error %: 0.72
+Cosine Similarity: 0.69
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 20 #################
+############################# Initial Composition ####################################
+   eSS5
+0   1.0
+L2 Error %: 0.79
+Cosine Similarity: 0.57
+############################## Composition After Initial Remove ###############################
+   eSS5
+0   1.0
+L2 Error %: 0.82
+Cosine Similarity: 0.57
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS9']
+L2 Error % 0.57
+Cosine Similarity 0.82
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS9']
+L2 Error % 0.57
+Cosine Similarity 0.82
+
+#################### Final Composition #################################
+['eSS9']
+L2 Error % 0.57
+Cosine Similarity 0.82
+####################################### Composition After Add-Remove #######################################
+   eSS9
+0   1.0
+L2 Error %: 0.57
+Cosine Similarity: 0.82
+
+
+
+
+
+                    ################ Sample 21 #################
+############################# Initial Composition ####################################
+   eSS37
+0    1.0
+L2 Error %: 0.57
+Cosine Similarity: 0.73
+############################## Composition After Initial Remove ###############################
+   eSS37
+0    1.0
+L2 Error %: 0.68
+Cosine Similarity: 0.73
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS28']
+L2 Error % 0.13
+Cosine Similarity 0.99
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS28']
+L2 Error % 0.13
+Cosine Similarity 0.99
+
+#################### Final Composition #################################
+['eSS28']
+L2 Error % 0.13
+Cosine Similarity 0.99
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS37']
+L2 Error % 0.43
+Cosine Similarity 0.81
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS37']
+L2 Error % 0.43
+Cosine Similarity 0.81
+
+#################### Final Composition #################################
+['eSS37']
+L2 Error % 0.43
+Cosine Similarity 0.81
+####################################### Composition After Add-Remove #######################################
+   eSS28
+0    1.0
+L2 Error %: 0.13
+Cosine Similarity: 0.99
+####################################### Composition After Add-Remove #######################################
+   eSS37
+0    1.0
+L2 Error %: 0.43
+Cosine Similarity: 0.81
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS2']
+L2 Error % 0.97
+Cosine Similarity 0.23
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS2']
+L2 Error % 0.97
+Cosine Similarity 0.23
+
+#################### Final Composition #################################
+['eSS2']
+L2 Error % 0.97
+Cosine Similarity 0.23
+####################################### Composition After Add-Remove #######################################
+   eSS2
+0   1.0
+L2 Error %: 0.97
+Cosine Similarity: 0.23
+
+
+
+
+
+                    ################ Sample 22 #################
+############################# Initial Composition ####################################
+   eSS40
+0    1.0
+L2 Error %: 0.95
+Cosine Similarity: 0.3
+############################## Composition After Initial Remove ###############################
+   eSS40
+0    1.0
+L2 Error %: 0.95
+Cosine Similarity: 0.3
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 23 #################
+############################# Initial Composition ####################################
+   eSS5
+0   1.0
+L2 Error %: 0.97
+Cosine Similarity: 0.21
+############################## Composition After Initial Remove ###############################
+   eSS5
+0   1.0
+L2 Error %: 0.98
+Cosine Similarity: 0.21
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS27']
+L2 Error % 0.41
+Cosine Similarity 0.91
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS27']
+L2 Error % 0.41
+Cosine Similarity 0.91
+
+#################### Final Composition #################################
+['eSS27']
+L2 Error % 0.41
+Cosine Similarity 0.91
+
+
+
+
+
+                    ################ Sample 24 #################
+############################# Initial Composition ####################################
+   eSS8
+0   1.0
+L2 Error %: 0.29
+Cosine Similarity: 0.91
+############################## Composition After Initial Remove ###############################
+   eSS8
+0   1.0
+L2 Error %: 0.42
+Cosine Similarity: 0.91
+
+############################## Performing Add-Remove Step ##############################
+####################################### Composition After Add-Remove #######################################
+   eSS27
+0    1.0
+L2 Error %: 0.41
+Cosine Similarity: 0.91
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS17']
+L2 Error % 0.23
+Cosine Similarity 0.95
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS17']
+L2 Error % 0.23
+Cosine Similarity 0.95
+
+#################### Final Composition #################################
+['eSS17']
+L2 Error % 0.23
+Cosine Similarity 0.95
+####################################### Composition After Add-Remove #######################################
+   eSS17
+0    1.0
+L2 Error %: 0.23
+Cosine Similarity: 0.95
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS19']
+L2 Error % 0.72
+Cosine Similarity 0.69
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS19']
+L2 Error % 0.72
+Cosine Similarity 0.69
+
+#################### Final Composition #################################
+['eSS19']
+L2 Error % 0.72
+Cosine Similarity 0.69
+####################################### Composition After Add-Remove #######################################
+   eSS19
+0    1.0
+L2 Error %: 0.72
+Cosine Similarity: 0.69
+
+
+
+
+
+                    ################ Sample 25 #################
+############################# Initial Composition ####################################
+   eSS25
+0    1.0
+L2 Error %: 0.51
+Cosine Similarity: 0.76
+############################## Composition After Initial Remove ###############################
+   eSS25
+0    1.0
+L2 Error %: 0.65
+Cosine Similarity: 0.76
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS5']
+L2 Error % 0.82
+Cosine Similarity 0.57
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS5']
+L2 Error % 0.82
+Cosine Similarity 0.57
+
+#################### Final Composition #################################
+['eSS5']
+L2 Error % 0.82
+Cosine Similarity 0.57
+####################################### Composition After Add-Remove #######################################
+   eSS5
+0   1.0
+L2 Error %: 0.82
+Cosine Similarity: 0.57
+
+
+
+
+
+                    ################ Sample 26 #################
+############################# Initial Composition ####################################
+   eSS20
+0    1.0
+L2 Error %: 0.65
+Cosine Similarity: 0.73
+############################## Composition After Initial Remove ###############################
+   eSS20
+0    1.0
+L2 Error %: 0.68
+Cosine Similarity: 0.73
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS37']
+L2 Error % 0.58
+Cosine Similarity 0.73
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS37']
+L2 Error % 0.58
+Cosine Similarity 0.73
+
+#################### Final Composition #################################
+['eSS37']
+L2 Error % 0.58
+Cosine Similarity 0.73
+####################################### Composition After Add-Remove #######################################
+   eSS37
+0    1.0
+L2 Error %: 0.58
+Cosine Similarity: 0.73
+
+
+
+
+
+                    ################ Sample 28 #################
+############################# Initial Composition ####################################
+   eSS33
+0    1.0
+L2 Error %: 0.21
+Cosine Similarity: 0.97
+############################## Composition After Initial Remove ###############################
+   eSS33
+0    1.0
+L2 Error %: 0.23
+Cosine Similarity: 0.97
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 27 #################
+############################# Initial Composition ####################################
+   eSS43
+0    1.0
+L2 Error %: 0.67
+Cosine Similarity: 0.72
+############################## Composition After Initial Remove ###############################
+   eSS43
+0    1.0
+L2 Error %: 0.69
+Cosine Similarity: 0.72
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 29 #################
+############################# Initial Composition ####################################
+   eSS28
+0    1.0
+L2 Error %: 0.48
+Cosine Similarity: 0.81
+############################## Composition After Initial Remove ###############################
+   eSS28
+0    1.0
+L2 Error %: 0.59
+Cosine Similarity: 0.81
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS40']
+L2 Error % 0.95
+Cosine Similarity 0.3
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS40']
+L2 Error % 0.95
+Cosine Similarity 0.3
+
+#################### Final Composition #################################
+['eSS40']
+L2 Error % 0.95
+Cosine Similarity 0.3
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS5']
+L2 Error % 0.98
+Cosine Similarity 0.21
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS5']
+L2 Error % 0.98
+Cosine Similarity 0.21
+
+#################### Final Composition #################################
+['eSS5']
+L2 Error % 0.98
+Cosine Similarity 0.21
+####################################### Composition After Add-Remove #######################################
+   eSS40
+0    1.0
+L2 Error %: 0.95
+Cosine Similarity: 0.3
+####################################### Composition After Add-Remove #######################################
+   eSS5
+0   1.0
+L2 Error %: 0.98
+Cosine Similarity: 0.21
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS8']
+L2 Error % 0.36
+Cosine Similarity 0.91
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS8']
+L2 Error % 0.36
+Cosine Similarity 0.91
+
+#################### Final Composition #################################
+['eSS8']
+L2 Error % 0.36
+Cosine Similarity 0.91
+
+
+
+
+
+                    ################ Sample 30 #################
+############################# Initial Composition ####################################
+   eSS10
+0    1.0
+L2 Error %: 0.35
+Cosine Similarity: 0.88
+############################## Composition After Initial Remove ###############################
+   eSS10
+0    1.0
+L2 Error %: 0.48
+Cosine Similarity: 0.88
+
+############################## Performing Add-Remove Step ##############################
+####################################### Composition After Add-Remove #######################################
+   eSS8
+0   1.0
+L2 Error %: 0.36
+Cosine Similarity: 0.91
+
+
+
+
+
+                    ################ Sample 31 #################
+############################# Initial Composition ####################################
+   eSS43
+0    1.0
+L2 Error %: 0.47
+Cosine Similarity: 0.79
+############################## Composition After Initial Remove ###############################
+   eSS43
+0    1.0
+L2 Error %: 0.61
+Cosine Similarity: 0.79
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 32 #################
+############################# Initial Composition ####################################
+   eSS36
+0    1.0
+L2 Error %: 0.91
+Cosine Similarity: 0.42
+############################## Composition After Initial Remove ###############################
+   eSS36
+0    1.0
+L2 Error %: 0.91
+Cosine Similarity: 0.42
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS25']
+L2 Error % 0.53
+Cosine Similarity 0.76
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS25']
+L2 Error % 0.53
+Cosine Similarity 0.76
+
+#################### Final Composition #################################
+['eSS25']
+L2 Error % 0.53
+Cosine Similarity 0.76
+####################################### Composition After Add-Remove #######################################
+   eSS25
+0    1.0
+L2 Error %: 0.53
+Cosine Similarity: 0.76
+
+
+
+
+
+                    ################ Sample 33 #################
+############################# Initial Composition ####################################
+   eSS10
+0    1.0
+L2 Error %: 0.27
+Cosine Similarity: 0.9
+############################## Composition After Initial Remove ###############################
+   eSS10
+0    1.0
+L2 Error %: 0.43
+Cosine Similarity: 0.9
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS20']
+L2 Error % 0.68
+Cosine Similarity 0.73
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS20']
+L2 Error % 0.68
+Cosine Similarity 0.73
+
+#################### Final Composition #################################
+['eSS20']
+L2 Error % 0.68
+Cosine Similarity 0.73
+####################################### Composition After Add-Remove #######################################
+   eSS20
+0    1.0
+L2 Error %: 0.68
+Cosine Similarity: 0.73
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS33']
+L2 Error % 0.23
+Cosine Similarity 0.97
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS33']
+L2 Error % 0.23
+Cosine Similarity 0.97
+
+#################### Final Composition #################################
+['eSS33']
+L2 Error % 0.23
+Cosine Similarity 0.97
+####################################### Composition After Add-Remove #######################################
+   eSS33
+0    1.0
+L2 Error %: 0.23
+Cosine Similarity: 0.97
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS28']
+L2 Error % 0.5
+Cosine Similarity 0.81
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS28']
+L2 Error % 0.5
+Cosine Similarity 0.81
+
+#################### Final Composition #################################
+['eSS28']
+L2 Error % 0.5
+Cosine Similarity 0.81
+
+
+
+
+
+                    ################ Sample 34 #################
+############################# Initial Composition ####################################
+   eSS29
+0    1.0
+L2 Error %: 0.47
+Cosine Similarity: 0.86
+############################## Composition After Initial Remove ###############################
+   eSS29
+0    1.0
+L2 Error %: 0.52
+Cosine Similarity: 0.86
+
+############################## Performing Add-Remove Step ##############################
+####################################### Composition After Add-Remove #######################################
+   eSS28
+0    1.0
+L2 Error %: 0.5
+Cosine Similarity: 0.81
+
+
+
+
+
+                    ################ Sample 35 #################
+############################# Initial Composition ####################################
+   eSS31
+0    1.0
+L2 Error %: 0.28
+Cosine Similarity: 0.94
+############################## Composition After Initial Remove ###############################
+   eSS31
+0    1.0
+L2 Error %: 0.35
+Cosine Similarity: 0.94
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 36 #################
+############################# Initial Composition ####################################
+   eSS28
+0    1.0
+L2 Error %: 0.56
+Cosine Similarity: 0.78
+############################## Composition After Initial Remove ###############################
+   eSS28
+0    1.0
+L2 Error %: 0.63
+Cosine Similarity: 0.78
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS10']
+L2 Error % 0.37
+Cosine Similarity 0.88
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS10']
+L2 Error % 0.37
+Cosine Similarity 0.88
+
+#################### Final Composition #################################
+['eSS10']
+L2 Error % 0.37
+Cosine Similarity 0.88
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS43']
+L2 Error % 0.49
+Cosine Similarity 0.79
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS43']
+L2 Error % 0.49
+Cosine Similarity 0.79
+
+#################### Final Composition #################################
+['eSS43']
+L2 Error % 0.49
+Cosine Similarity 0.79
+####################################### Composition After Add-Remove #######################################
+   eSS10
+0    1.0
+L2 Error %: 0.37
+Cosine Similarity: 0.88
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS36']
+L2 Error % 0.91
+Cosine Similarity 0.42
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS36']
+L2 Error % 0.91
+Cosine Similarity 0.42
+
+#################### Final Composition #################################
+['eSS36']
+L2 Error % 0.91
+Cosine Similarity 0.42
+####################################### Composition After Add-Remove #######################################
+   eSS43
+0    1.0
+L2 Error %: 0.49
+Cosine Similarity: 0.79
+####################################### Composition After Add-Remove #######################################
+   eSS36
+0    1.0
+L2 Error %: 0.91
+Cosine Similarity: 0.42
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS43']
+L2 Error % 0.69
+Cosine Similarity 0.72
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS43']
+L2 Error % 0.69
+Cosine Similarity 0.72
+
+#################### Final Composition #################################
+['eSS43']
+L2 Error % 0.69
+Cosine Similarity 0.72
+
+
+
+
+
+                    ################ Sample 37 #################
+############################# Initial Composition ####################################
+   eSS37
+0    1.0
+L2 Error %: 0.87
+Cosine Similarity: 0.49
+############################## Composition After Initial Remove ###############################
+   eSS37
+0    1.0
+L2 Error %: 0.87
+Cosine Similarity: 0.49
+
+############################## Performing Add-Remove Step ##############################
+####################################### Composition After Add-Remove #######################################
+   eSS43
+0    1.0
+L2 Error %: 0.69
+Cosine Similarity: 0.72
+
+
+
+
+
+                    ################ Sample 38 #################
+############################# Initial Composition ####################################
+   eSS47
+0    1.0
+L2 Error %: 0.67
+Cosine Similarity: 0.64
+############################## Composition After Initial Remove ###############################
+   eSS47
+0    1.0
+L2 Error %: 0.77
+Cosine Similarity: 0.64
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 39 #################
+############################# Initial Composition ####################################
+   eSS31
+0    1.0
+L2 Error %: 0.37
+Cosine Similarity: 0.84
+############################## Composition After Initial Remove ###############################
+   eSS31
+0    1.0
+L2 Error %: 0.54
+Cosine Similarity: 0.84
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 40 #################
+############################# Initial Composition ####################################
+   eSS8
+0   1.0
+L2 Error %: 0.38
+Cosine Similarity: 0.89
+############################## Composition After Initial Remove ###############################
+   eSS8
+0   1.0
+L2 Error %: 0.46
+Cosine Similarity: 0.89
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS10']
+L2 Error % 0.33
+Cosine Similarity 0.9
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS10']
+L2 Error % 0.33
+Cosine Similarity 0.9
+
+#################### Final Composition #################################
+['eSS10']
+L2 Error % 0.33
+Cosine Similarity 0.9
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS31']
+L2 Error % 0.35
+Cosine Similarity 0.94
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS31']
+L2 Error % 0.35
+Cosine Similarity 0.94
+
+#################### Final Composition #################################
+['eSS31']
+L2 Error % 0.35
+Cosine Similarity 0.94
+####################################### Composition After Add-Remove #######################################
+   eSS10
+0    1.0
+L2 Error %: 0.33
+Cosine Similarity: 0.9
+####################################### Composition After Add-Remove #######################################
+   eSS31
+0    1.0
+L2 Error %: 0.35
+Cosine Similarity: 0.94
+
+
+
+
+
+                    ################ Sample 41 #################
+############################# Initial Composition ####################################
+   eSS40
+0    1.0
+L2 Error %: 0.57
+Cosine Similarity: 0.66
+############################## Composition After Initial Remove ###############################
+   eSS40
+0    1.0
+L2 Error %: 0.76
+Cosine Similarity: 0.66
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 42 #################
+############################# Initial Composition ####################################
+   eSS15
+0    1.0
+L2 Error %: 0.45
+Cosine Similarity: 0.85
+############################## Composition After Initial Remove ###############################
+   eSS15
+0    1.0
+L2 Error %: 0.52
+Cosine Similarity: 0.85
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS28']
+L2 Error % 0.63
+Cosine Similarity 0.78
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS28']
+L2 Error % 0.63
+Cosine Similarity 0.78
+
+#################### Final Composition #################################
+['eSS28']
+L2 Error % 0.63
+Cosine Similarity 0.78
+####################################### Composition After Add-Remove #######################################
+   eSS28
+0    1.0
+L2 Error %: 0.63
+Cosine Similarity: 0.78
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS29']
+L2 Error % 0.52
+Cosine Similarity 0.86
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS29']
+L2 Error % 0.52
+Cosine Similarity 0.86
+
+#################### Final Composition #################################
+['eSS29']
+L2 Error % 0.52
+Cosine Similarity 0.86
+####################################### Composition After Add-Remove #######################################
+   eSS29
+0    1.0
+L2 Error %: 0.52
+Cosine Similarity: 0.86
+
+
+
+
+
+                    ################ Sample 43 #################
+############################# Initial Composition ####################################
+   eSS39
+0    1.0
+L2 Error %: 0.74
+Cosine Similarity: 0.5
+############################## Composition After Initial Remove ###############################
+   eSS39
+0    1.0
+L2 Error %: 0.87
+Cosine Similarity: 0.5
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS37']
+L2 Error % 0.87
+Cosine Similarity 0.49
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS37']
+L2 Error % 0.87
+Cosine Similarity 0.49
+
+#################### Final Composition #################################
+['eSS37']
+L2 Error % 0.87
+Cosine Similarity 0.49
+####################################### Composition After Add-Remove #######################################
+   eSS37
+0    1.0
+L2 Error %: 0.87
+Cosine Similarity: 0.49
+
+
+
+
+
+                    ################ Sample 44 #################
+############################# Initial Composition ####################################
+   eSS2
+0   1.0
+L2 Error %: 0.33
+Cosine Similarity: 0.84
+############################## Composition After Initial Remove ###############################
+   eSS2
+0   1.0
+L2 Error %: 0.55
+Cosine Similarity: 0.84
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 45 #################
+############################# Initial Composition ####################################
+   eSS36
+0    1.0
+L2 Error %: 0.62
+Cosine Similarity: 0.62
+############################## Composition After Initial Remove ###############################
+   eSS36
+0    1.0
+L2 Error %: 0.79
+Cosine Similarity: 0.62
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS8']
+L2 Error % 0.46
+Cosine Similarity 0.89
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS8']
+L2 Error % 0.46
+Cosine Similarity 0.89
+
+#################### Final Composition #################################
+['eSS8']
+L2 Error % 0.46
+Cosine Similarity 0.89
+####################################### Composition After Add-Remove #######################################
+   eSS8
+0   1.0
+L2 Error %: 0.46
+Cosine Similarity: 0.89
+
+
+
+
+
+                    ################ Sample 46 #################
+############################# Initial Composition ####################################
+   eSS24
+0    1.0
+L2 Error %: 0.52
+Cosine Similarity: 0.8
+############################## Composition After Initial Remove ###############################
+   eSS24
+0    1.0
+L2 Error %: 0.6
+Cosine Similarity: 0.8
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS47']
+L2 Error % 0.67
+Cosine Similarity 0.64
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS47']
+L2 Error % 0.67
+Cosine Similarity 0.64
+
+#################### Final Composition #################################
+['eSS47']
+L2 Error % 0.67
+Cosine Similarity 0.64
+####################################### Composition After Add-Remove #######################################
+   eSS47
+0    1.0
+L2 Error %: 0.67
+Cosine Similarity: 0.64
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS31']
+L2 Error % 0.45
+Cosine Similarity 0.84
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS31']
+L2 Error % 0.45
+Cosine Similarity 0.84
+
+#################### Final Composition #################################
+['eSS31']
+L2 Error % 0.45
+Cosine Similarity 0.84
+####################################### Composition After Add-Remove #######################################
+   eSS31
+0    1.0
+L2 Error %: 0.45
+Cosine Similarity: 0.84
+
+
+
+
+
+                    ################ Sample 47 #################
+############################# Initial Composition ####################################
+   eSS13
+0    1.0
+L2 Error %: 0.68
+Cosine Similarity: 0.67
+############################## Composition After Initial Remove ###############################
+   eSS13
+0    1.0
+L2 Error %: 0.75
+Cosine Similarity: 0.67
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 48 #################
+############################# Initial Composition ####################################
+   eSS20
+0    1.0
+L2 Error %: 0.31
+Cosine Similarity: 0.85
+############################## Composition After Initial Remove ###############################
+   eSS20
+0    1.0
+L2 Error %: 0.52
+Cosine Similarity: 0.85
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS15']
+L2 Error % 0.45
+Cosine Similarity 0.85
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS15']
+L2 Error % 0.45
+Cosine Similarity 0.85
+
+#################### Final Composition #################################
+['eSS15']
+L2 Error % 0.45
+Cosine Similarity 0.85
+####################################### Composition After Add-Remove #######################################
+   eSS15
+0    1.0
+L2 Error %: 0.45
+Cosine Similarity: 0.85
+
+
+
+
+
+                    ################ Sample 49 #################
+############################# Initial Composition ####################################
+   eSS42
+0    1.0
+L2 Error %: 0.63
+Cosine Similarity: 0.72
+############################## Composition After Initial Remove ###############################
+   eSS42
+0    1.0
+L2 Error %: 0.7
+Cosine Similarity: 0.72
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS2']
+L2 Error % 0.42
+Cosine Similarity 0.84
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS2']
+L2 Error % 0.42
+Cosine Similarity 0.84
+
+#################### Final Composition #################################
+['eSS2']
+L2 Error % 0.42
+Cosine Similarity 0.84
+####################################### Composition After Add-Remove #######################################
+   eSS2
+0   1.0
+L2 Error %: 0.42
+Cosine Similarity: 0.84
+
+
+
+
+
+                    ################ Sample 50 #################
+############################# Initial Composition ####################################
+   eSS23
+0    1.0
+L2 Error %: 0.68
+Cosine Similarity: 0.56
+############################## Composition After Initial Remove ###############################
+   eSS23
+0    1.0
+L2 Error %: 0.83
+Cosine Similarity: 0.56
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS39']
+L2 Error % 0.8
+Cosine Similarity 0.5
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS39']
+L2 Error % 0.8
+Cosine Similarity 0.5
+
+#################### Final Composition #################################
+['eSS39']
+L2 Error % 0.8
+Cosine Similarity 0.5
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS43']
+L2 Error % 0.64
+Cosine Similarity 0.72
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS43']
+L2 Error % 0.62
+Cosine Similarity 0.72
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 2 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS43']
+L2 Error % 0.62
+Cosine Similarity 0.72
+
+#################### Final Composition #################################
+['eSS43']
+L2 Error % 0.62
+Cosine Similarity 0.72
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS36']
+L2 Error % 0.67
+Cosine Similarity 0.62
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS36']
+L2 Error % 0.67
+Cosine Similarity 0.62
+
+#################### Final Composition #################################
+['eSS36']
+L2 Error % 0.67
+Cosine Similarity 0.62
+####################################### Composition After Add-Remove #######################################
+   eSS43
+0    1.0
+L2 Error %: 0.62
+Cosine Similarity: 0.72
+####################################### Composition After Add-Remove #######################################
+   eSS39
+0    1.0
+L2 Error %: 0.8
+Cosine Similarity: 0.5
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS24']
+L2 Error % 0.6
+Cosine Similarity 0.8
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS24']
+L2 Error % 0.6
+Cosine Similarity 0.8
+
+#################### Final Composition #################################
+['eSS24']
+L2 Error % 0.6
+Cosine Similarity 0.8
+####################################### Composition After Add-Remove #######################################
+   eSS24
+0    1.0
+L2 Error %: 0.6
+Cosine Similarity: 0.8
+
+
+
+
+
+                    ################ Sample 51 #################
+############################# Initial Composition ####################################
+   eSS4
+0   1.0
+L2 Error %: 0.6
+Cosine Similarity: 0.64
+############################## Composition After Initial Remove ###############################
+   eSS4
+0   1.0
+L2 Error %: 0.77
+Cosine Similarity: 0.64
+
+############################## Performing Add-Remove Step ##############################
+####################################### Composition After Add-Remove #######################################
+   eSS36
+0    1.0
+L2 Error %: 0.67
+Cosine Similarity: 0.62
+
+
+
+
+
+                    ################ Sample 52 #################
+############################# Initial Composition ####################################
+   eSS19
+0    1.0
+L2 Error %: 0.88
+Cosine Similarity: 0.42
+############################## Composition After Initial Remove ###############################
+   eSS19
+0    1.0
+L2 Error %: 0.91
+Cosine Similarity: 0.42
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 53 #################
+############################# Initial Composition ####################################
+   eSS37
+0    1.0
+L2 Error %: 0.75
+Cosine Similarity: 0.65
+############################## Composition After Initial Remove ###############################
+   eSS37
+0    1.0
+L2 Error %: 0.76
+Cosine Similarity: 0.65
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 54 #################
+############################# Initial Composition ####################################
+   eSS9
+0   1.0
+L2 Error %: 0.64
+Cosine Similarity: 0.74
+############################## Composition After Initial Remove ###############################
+   eSS9
+0   1.0
+L2 Error %: 0.67
+Cosine Similarity: 0.74
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS13']
+L2 Error % 0.75
+Cosine Similarity 0.67
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS13']
+L2 Error % 0.75
+Cosine Similarity 0.67
+
+#################### Final Composition #################################
+['eSS13']
+L2 Error % 0.75
+Cosine Similarity 0.67
+####################################### Composition After Add-Remove #######################################
+   eSS13
+0    1.0
+L2 Error %: 0.75
+Cosine Similarity: 0.67
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS20']
+L2 Error % 0.33
+Cosine Similarity 0.85
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS20']
+L2 Error % 0.33
+Cosine Similarity 0.85
+
+#################### Final Composition #################################
+['eSS20']
+L2 Error % 0.33
+Cosine Similarity 0.85
+####################################### Composition After Add-Remove #######################################
+   eSS20
+0    1.0
+L2 Error %: 0.33
+Cosine Similarity: 0.85
+
+
+
+
+
+                    ################ Sample 55 #################
+############################# Initial Composition ####################################
+   eSS36
+0    1.0
+L2 Error %: 0.72
+Cosine Similarity: 0.65
+############################## Composition After Initial Remove ###############################
+   eSS36
+0    1.0
+L2 Error %: 0.76
+Cosine Similarity: 0.65
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 56 #################
+############################# Initial Composition ####################################
+   eSS24
+0    1.0
+L2 Error %: 0.67
+Cosine Similarity: 0.73
+############################## Composition After Initial Remove ###############################
+   eSS24
+0    1.0
+L2 Error %: 0.68
+Cosine Similarity: 0.73
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS42']
+L2 Error % 0.7
+Cosine Similarity 0.72
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS42']
+L2 Error % 0.7
+Cosine Similarity 0.72
+
+#################### Final Composition #################################
+['eSS42']
+L2 Error % 0.7
+Cosine Similarity 0.72
+####################################### Composition After Add-Remove #######################################
+   eSS42
+0    1.0
+L2 Error %: 0.7
+Cosine Similarity: 0.72
+
+
+
+
+
+                    ################ Sample 57 #################
+############################# Initial Composition ####################################
+   eSS47
+0    1.0
+L2 Error %: 0.41
+Cosine Similarity: 0.88
+############################## Composition After Initial Remove ###############################
+   eSS47
+0    1.0
+L2 Error %: 0.47
+Cosine Similarity: 0.88
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS2']
+L2 Error % 0.73
+Cosine Similarity 0.6
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS2']
+L2 Error % 0.73
+Cosine Similarity 0.6
+
+#################### Final Composition #################################
+['eSS2']
+L2 Error % 0.73
+Cosine Similarity 0.6
+####################################### Composition After Add-Remove #######################################
+   eSS2
+0   1.0
+L2 Error %: 0.73
+Cosine Similarity: 0.6
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS4']
+L2 Error % 0.62
+Cosine Similarity 0.64
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS4']
+L2 Error % 0.62
+Cosine Similarity 0.64
+
+#################### Final Composition #################################
+['eSS4']
+L2 Error % 0.62
+Cosine Similarity 0.64
+
+
+
+
+
+                    ################ Sample 58 #################
+############################# Initial Composition ####################################
+   eSS2
+0   1.0
+L2 Error %: 0.9
+Cosine Similarity: 0.34
+############################## Composition After Initial Remove ###############################
+   eSS2
+0   1.0
+L2 Error %: 0.94
+Cosine Similarity: 0.34
+
+############################## Performing Add-Remove Step ##############################
+####################################### Composition After Add-Remove #######################################
+   eSS4
+0   1.0
+L2 Error %: 0.62
+Cosine Similarity: 0.64
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS37']
+L2 Error % 0.76
+Cosine Similarity 0.65
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS37']
+L2 Error % 0.76
+Cosine Similarity 0.65
+
+#################### Final Composition #################################
+['eSS37']
+L2 Error % 0.76
+Cosine Similarity 0.65
+
+
+
+
+
+                    ################ Sample 59 #################
+############################# Initial Composition ####################################
+   eSS36
+0    1.0
+L2 Error %: 0.19
+Cosine Similarity: 0.98
+############################## Composition After Initial Remove ###############################
+   eSS36
+0    1.0
+L2 Error %: 0.19
+Cosine Similarity: 0.98
+
+############################## Performing Add-Remove Step ##############################
+####################################### Composition After Add-Remove #######################################
+   eSS37
+0    1.0
+L2 Error %: 0.76
+Cosine Similarity: 0.65
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS19']
+L2 Error % 0.91
+Cosine Similarity 0.42
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS19']
+L2 Error % 0.91
+Cosine Similarity 0.42
+
+#################### Final Composition #################################
+['eSS19']
+L2 Error % 0.91
+Cosine Similarity 0.42
+####################################### Composition After Add-Remove #######################################
+   eSS19
+0    1.0
+L2 Error %: 0.91
+Cosine Similarity: 0.42
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS9']
+L2 Error % 0.67
+Cosine Similarity 0.74
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS9']
+L2 Error % 0.67
+Cosine Similarity 0.74
+
+#################### Final Composition #################################
+['eSS9']
+L2 Error % 0.67
+Cosine Similarity 0.74
+
+
+
+
+
+                    ################ Sample 60 #################
+############################# Initial Composition ####################################
+   eSS4
+0   1.0
+L2 Error %: 0.53
+Cosine Similarity: 0.75
+############################## Composition After Initial Remove ###############################
+   eSS4
+0   1.0
+L2 Error %: 0.66
+Cosine Similarity: 0.75
+
+############################## Performing Add-Remove Step ##############################
+####################################### Composition After Add-Remove #######################################
+   eSS9
+0   1.0
+L2 Error %: 0.67
+Cosine Similarity: 0.74
+
+
+
+
+
+                    ################ Sample 61 #################
+############################# Initial Composition ####################################
+   eSS35
+0    1.0
+L2 Error %: 0.06
+Cosine Similarity: 1.0
+############################## Composition After Initial Remove ###############################
+   eSS35
+0    1.0
+L2 Error %: 0.06
+Cosine Similarity: 1.0
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 62 #################
+############################# Initial Composition ####################################
+   eSS25
+0    1.0
+L2 Error %: 0.36
+Cosine Similarity: 0.8
+############################## Composition After Initial Remove ###############################
+   eSS25
+0    1.0
+L2 Error %: 0.6
+Cosine Similarity: 0.8
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS36']
+L2 Error % 0.76
+Cosine Similarity 0.65
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS36']
+L2 Error % 0.76
+Cosine Similarity 0.65
+
+#################### Final Composition #################################
+['eSS36']
+L2 Error % 0.76
+Cosine Similarity 0.65
+####################################### Composition After Add-Remove #######################################
+   eSS36
+0    1.0
+L2 Error %: 0.76
+Cosine Similarity: 0.65
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS24']
+L2 Error % 0.68
+Cosine Similarity 0.73
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS24']
+L2 Error % 0.68
+Cosine Similarity 0.73
+
+#################### Final Composition #################################
+['eSS24']
+L2 Error % 0.68
+Cosine Similarity 0.73
+####################################### Composition After Add-Remove #######################################
+   eSS24
+0    1.0
+L2 Error %: 0.68
+Cosine Similarity: 0.73
+
+
+
+
+
+                    ################ Sample 63 #################
+############################# Initial Composition ####################################
+   eSS40
+0    1.0
+L2 Error %: 0.65
+Cosine Similarity: 0.7
+############################## Composition After Initial Remove ###############################
+   eSS40
+0    1.0
+L2 Error %: 0.71
+Cosine Similarity: 0.7
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 64 #################
+############################# Initial Composition ####################################
+   eSS17
+0    1.0
+L2 Error %: 0.34
+Cosine Similarity: 0.86
+############################## Composition After Initial Remove ###############################
+   eSS17
+0    1.0
+L2 Error %: 0.52
+Cosine Similarity: 0.86
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS47']
+L2 Error % 0.47
+Cosine Similarity 0.88
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS47']
+L2 Error % 0.47
+Cosine Similarity 0.88
+
+#################### Final Composition #################################
+['eSS47']
+L2 Error % 0.47
+Cosine Similarity 0.88
+####################################### Composition After Add-Remove #######################################
+   eSS47
+0    1.0
+L2 Error %: 0.47
+Cosine Similarity: 0.88
+
+
+
+
+
+                    ################ Sample 65 #################
+############################# Initial Composition ####################################
+   eSS4
+0   1.0
+L2 Error %: 0.6
+Cosine Similarity: 0.68
+############################## Composition After Initial Remove ###############################
+   eSS4
+0   1.0
+L2 Error %: 0.73
+Cosine Similarity: 0.68
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS2']
+L2 Error % 0.94
+Cosine Similarity 0.34
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS2']
+L2 Error % 0.94
+Cosine Similarity 0.34
+
+#################### Final Composition #################################
+['eSS2']
+L2 Error % 0.94
+Cosine Similarity 0.34
+####################################### Composition After Add-Remove #######################################
+   eSS2
+0   1.0
+L2 Error %: 0.94
+Cosine Similarity: 0.34
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS36']
+L2 Error % 0.19
+Cosine Similarity 0.98
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS36']
+L2 Error % 0.19
+Cosine Similarity 0.98
+
+#################### Final Composition #################################
+['eSS36']
+L2 Error % 0.19
+Cosine Similarity 0.98
+####################################### Composition After Add-Remove #######################################
+   eSS36
+0    1.0
+L2 Error %: 0.19
+Cosine Similarity: 0.98
+
+
+
+
+
+                    ################ Sample 66 #################
+############################# Initial Composition ####################################
+   eSS25
+0    1.0
+L2 Error %: 0.8
+Cosine Similarity: 0.56
+############################## Composition After Initial Remove ###############################
+   eSS25
+0    1.0
+L2 Error %: 0.83
+Cosine Similarity: 0.56
+
+############################## Performing Add-Remove Step ##############################
+
+
+
+
+
+                    ################ Sample 67 #################
+############################# Initial Composition ####################################
+   eSS1
+0   1.0
+L2 Error %: 0.53
+Cosine Similarity: 0.78
+############################## Composition After Initial Remove ###############################
+   eSS1
+0   1.0
+L2 Error %: 0.63
+Cosine Similarity: 0.78
+
+############################## Performing Add-Remove Step ##############################
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS4']
+L2 Error % 0.6
+Cosine Similarity 0.75
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS4']
+L2 Error % 0.6
+Cosine Similarity 0.75
+
+#################### Final Composition #################################
+['eSS4']
+L2 Error % 0.6
+Cosine Similarity 0.75
+####################################### Composition After Add-Remove #######################################
+   eSS4
+0   1.0
+L2 Error %: 0.6
+Cosine Similarity: 0.75
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS35']
+L2 Error % 0.06
+Cosine Similarity 1.0
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS35']
+L2 Error % 0.06
+Cosine Similarity 1.0
+
+#################### Final Composition #################################
+['eSS35']
+L2 Error % 0.06
+Cosine Similarity 1.0
+####################################### Composition After Add-Remove #######################################
+   eSS35
+0    1.0
+L2 Error %: 0.06
+Cosine Similarity: 1.0
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS40']
+L2 Error % 0.71
+Cosine Similarity 0.7
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS40']
+L2 Error % 0.71
+Cosine Similarity 0.7
+
+#################### Final Composition #################################
+['eSS40']
+L2 Error % 0.71
+Cosine Similarity 0.7
+####################################### Composition After Add-Remove #######################################
+   eSS40
+0    1.0
+L2 Error %: 0.71
+Cosine Similarity: 0.7
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS25']
+L2 Error % 0.47
+Cosine Similarity 0.8
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS25']
+L2 Error % 0.47
+Cosine Similarity 0.8
+
+#################### Final Composition #################################
+['eSS25']
+L2 Error % 0.47
+Cosine Similarity 0.8
+####################################### Composition After Add-Remove #######################################
+   eSS25
+0    1.0
+L2 Error %: 0.47
+Cosine Similarity: 0.8
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS17']
+L2 Error % 0.4
+Cosine Similarity 0.86
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS17']
+L2 Error % 0.4
+Cosine Similarity 0.86
+
+#################### Final Composition #################################
+['eSS17']
+L2 Error % 0.4
+Cosine Similarity 0.86
+####################################### Composition After Add-Remove #######################################
+   eSS17
+0    1.0
+L2 Error %: 0.4
+Cosine Similarity: 0.86
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS4']
+L2 Error % 0.65
+Cosine Similarity 0.68
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS4']
+L2 Error % 0.65
+Cosine Similarity 0.68
+
+#################### Final Composition #################################
+['eSS4']
+L2 Error % 0.65
+Cosine Similarity 0.68
+####################################### Composition After Add-Remove #######################################
+   eSS4
+0   1.0
+L2 Error %: 0.65
+Cosine Similarity: 0.68
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS25']
+L2 Error % 0.83
+Cosine Similarity 0.56
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS25']
+L2 Error % 0.83
+Cosine Similarity 0.56
+
+#################### Final Composition #################################
+['eSS25']
+L2 Error % 0.83
+Cosine Similarity 0.56
+####################################### Composition After Add-Remove #######################################
+   eSS25
+0    1.0
+L2 Error %: 0.83
+Cosine Similarity: 0.56
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 0 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS6']
+L2 Error % 0.53
+Cosine Similarity 0.44
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!! LAYER: 1 !!!!!!!!!!!!!!!!!!!!!!!!!
+Best Signature Composition ['eSS6']
+L2 Error % 0.53
+Cosine Similarity 0.44
+
+#################### Final Composition #################################
+['eSS6']
+L2 Error % 0.53
+Cosine Similarity 0.44
+####################################### Composition After Add-Remove #######################################
+   eSS6
+0   1.0
+L2 Error %: 0.53
+Cosine Similarity: 0.44

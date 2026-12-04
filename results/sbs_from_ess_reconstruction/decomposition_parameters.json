@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-04T14:29:57",
+  "run_dir": null,
+  "inputs": {
+    "signatures_decomposed": "../../data/andy_sbs96.tsv",
+    "signature_database": "../../data/ess_sbs96.tsv",
+    "samples": "COSMIC signatures (same file as decomposed)",
+    "n_samples": 67,
+    "sha256": {
+      "andy_sbs96.tsv": "12e2bc62ff3ac16479c90c903609ae539d8b13f4f5a170cfd2f923b2002095f4",
+      "ess_sbs96.tsv": "d3547a41d20367aeae3c2248ebcd6d324d3cc69b788c4e454c87a8f964647651",
+      "decomposition_input_samples.tsv": "b27e26af55b79c46d9895bd3b8604abb50482bda639d4900f226b6e16e5bec10"
+    }
+  },
+  "settings": {
+    "input_type": "matrix",
+    "genome_build": "GRCh38",
+    "collapse_to_SBS96": false,
+    "new_signature_thresh_hold": 0.0,
+    "nnls_add_penalty": 0.05,
+    "nnls_remove_penalty": 0.01,
+    "initial_remove_penalty": 0.05,
+    "add_background_signatures": true,
+    "connected_sigs": false,
+    "make_plots": false,
+    "export_probabilities": false,
+    "verbose": false
+  },
+  "summary": {
+    "cosmic_signatures": 67,
+    "explained_by_eSS": 67,
+    "not_explained": 0,
+    "explained_min_cosine": 0.21
+  },
+  "software": {
+    "SigProfilerAssignment": "1.1.4",
+    "SigProfilerMatrixGenerator": "1.6.0",
+    "SigProfilerPlotting": "1.6.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1"
+  }
+}
